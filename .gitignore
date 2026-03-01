@@ -1,0 +1,14 @@
+# служебное от Jupyter
+.ipynb_checkpoints/
+
+# python
+__pycache__/
+*.pyc
+
+# данные и тяжёлые модели
+data/raw/
+models/rubert_news_sentiment/model.safetensors
+models/rubert_news_sentiment/trainer_output/
+models/cnn_news_sentiment.pth
+models/*.bin
+models/*.safetensors
